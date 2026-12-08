@@ -1,0 +1,997 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#1F302B">
+  <meta name="description" content="Discover exceptional homes, luxury apartments and premium properties with ESTATELY. Find your place. Live your story.">
+  <title>ESTATELY | Find Your Place. Live Your Story.</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- ANNOUNCEMENT BAR -->
+  <div class="announcement-bar">
+    <p>Discover exceptional spaces. Find your next chapter.</p>
+    <a href="#properties">Explore properties <i class="fa-solid fa-arrow-right"></i></a>
+  </div>
+
+  <!-- HEADER -->
+  <header class="header" id="header">
+    <div class="container header-container">
+
+      <a href="#home" class="brand">
+        <span class="brand-icon"><i class="fa-solid fa-house-chimney"></i></span>
+        <span class="brand-name">ESTATELY<span class="brand-dot">.</span></span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+
+      <nav class="navbar" id="navbar">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#properties" class="nav-link">Properties</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#services" class="nav-link">Services</a>
+        <a href="#agents" class="nav-link">Our Agents</a>
+        <a href="#contact" class="nav-link nav-contact">Contact Us</a>
+      </nav>
+
+    </div>
+  </header>
+
+  <main>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+      <div class="hero-image">
+        <img src="hero-estate.jpg" alt="Luxury modern estate surrounded by landscaped gardens">
+      </div>
+      <div class="hero-overlay"></div>
+
+      <div class="container hero-container">
+        <div class="hero-content">
+          <span class="eyebrow hero-eyebrow">
+            <span></span> YOUR NEXT CHAPTER STARTS HERE
+          </span>
+
+          <h1>Find a place<br>to call <em>home.</em></h1>
+
+          <p>
+            Explore thoughtfully selected homes, exceptional spaces
+            and properties designed around the way you want to live.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#properties" class="btn btn-gold">
+              Explore Properties <i class="fa-solid fa-arrow-right"></i>
+            </a>
+            <a href="#about" class="btn btn-outline-light">Discover ESTATELY</a>
+          </div>
+
+          <div class="hero-trust">
+            <div class="trust-avatars">
+              <span>R</span><span>A</span><span>S</span><span>M</span>
+            </div>
+            <div>
+              <strong>Exceptional spaces, carefully selected</strong>
+              <small>Your property journey begins with us.</small>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-side-note">
+          <span>ESTATELY COLLECTION</span>
+          <span>01 / 09</span>
+        </div>
+      </div>
+
+      <!-- SEARCH PANEL -->
+      <div class="container search-container">
+        <form class="property-search" id="searchForm">
+          <div class="search-field">
+            <label for="searchLocation">Location</label>
+            <div class="search-input">
+              <i class="fa-solid fa-location-dot"></i>
+              <input type="text" id="searchLocation" placeholder="City or neighbourhood">
+            </div>
+          </div>
+
+          <div class="search-field">
+            <label for="searchType">Property Type</label>
+            <div class="search-input">
+              <i class="fa-solid fa-building"></i>
+              <select id="searchType">
+                <option value="all">All Properties</option>
+                <option value="villa">Villa</option>
+                <option value="apartment">Apartment</option>
+                <option value="house">House</option>
+                <option value="penthouse">Penthouse</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="search-field">
+            <label for="searchBudget">Maximum Budget</label>
+            <div class="search-input">
+              <i class="fa-solid fa-indian-rupee-sign"></i>
+              <select id="searchBudget">
+                <option value="all">Any Budget</option>
+                <option value="10000000">Up to ₹1 Cr</option>
+                <option value="20000000">Up to ₹2 Cr</option>
+                <option value="30000000">Up to ₹3 Cr</option>
+                <option value="50000000">Up to ₹5 Cr</option>
+                <option value="100000000">Up to ₹10 Cr</option>
+              </select>
+            </div>
+          </div>
+
+          <button type="submit" class="search-button">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            Search
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <!-- INTRO STRIP -->
+    <section class="intro-strip">
+      <div class="container intro-grid">
+        <div class="intro-item">
+          <span class="intro-number">01</span>
+          <div>
+            <strong>Thoughtful Selection</strong>
+            <small>Homes worth discovering</small>
+          </div>
+        </div>
+
+        <div class="intro-item">
+          <span class="intro-number">02</span>
+          <div>
+            <strong>Personal Guidance</strong>
+            <small>Support at every step</small>
+          </div>
+        </div>
+
+        <div class="intro-item">
+          <span class="intro-number">03</span>
+          <div>
+            <strong>Exceptional Living</strong>
+            <small>Spaces that inspire</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURED PROPERTIES -->
+    <section class="section properties-section" id="properties">
+      <div class="container">
+
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">THE ESTATELY COLLECTION</span>
+            <h2>Find your <em>perfect place.</em></h2>
+            <p>Explore a curated collection of homes made for exceptional living.</p>
+          </div>
+
+          <a href="#properties" class="text-link" id="viewAllProperties">
+            View all properties <i class="fa-solid fa-arrow-right"></i>
+          </a>
+        </div>
+
+        <div class="property-toolbar">
+          <div class="property-tabs" id="propertyTabs">
+            <button class="property-tab active" data-filter="all">All Properties</button>
+            <button class="property-tab" data-filter="buy">For Sale</button>
+            <button class="property-tab" data-filter="rent">For Rent</button>
+          </div>
+
+          <div class="sort-control">
+            <label for="sortProperties">Sort by</label>
+            <select id="sortProperties">
+              <option value="featured">Featured</option>
+              <option value="low">Price: Low to High</option>
+              <option value="high">Price: High to Low</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="property-grid" id="propertyGrid">
+
+          <!-- PROPERTY 1 -->
+          <article class="property-card"
+            data-id="1"
+            data-name="The Grand Villa"
+            data-location="Whitefield, Bengaluru"
+            data-type="villa"
+            data-purpose="buy"
+            data-price="42500000"
+            data-price-label="₹4.25 Cr"
+            data-beds="5"
+            data-baths="5"
+            data-area="4200"
+            data-image="property-1.jpg"
+            data-description="A beautiful contemporary villa featuring expansive living spaces, elegant interiors, landscaped gardens and a private swimming pool.">
+
+            <div class="property-image">
+              <img src="property-1.jpg" alt="Luxury contemporary villa with swimming pool" loading="lazy">
+              <span class="property-badge">FEATURED</span>
+              <button class="wishlist-button" aria-label="Add The Grand Villa to wishlist">
+                <i class="fa-regular fa-heart"></i>
+              </button>
+              <span class="property-purpose">FOR SALE</span>
+            </div>
+
+            <div class="property-info">
+              <div class="property-price">₹4.25 Cr</div>
+              <h3>The Grand Villa</h3>
+              <p class="property-location"><i class="fa-solid fa-location-dot"></i> Whitefield, Bengaluru</p>
+              <div class="property-specs">
+                <span><i class="fa-solid fa-bed"></i> 5 Beds</span>
+                <span><i class="fa-solid fa-bath"></i> 5 Baths</span>
+                <span><i class="fa-solid fa-maximize"></i> 4,200 sqft</span>
+              </div>
+              <button class="property-details-button" data-property="1">
+                View Details <i class="fa-solid fa-arrow-right"></i>
+              </button>
+            </div>
+          </article>
+
+          <!-- PROPERTY 2 -->
+          <article class="property-card"
+            data-id="2"
+            data-name="The Ivory Residence"
+            data-location="Indiranagar, Bengaluru"
+            data-type="apartment"
+            data-purpose="buy"
+            data-price="18500000"
+            data-price-label="₹1.85 Cr"
+            data-beds="3"
+            data-baths="3"
+            data-area="1850"
+            data-image="property-2.jpg"
+            data-description="A refined urban residence with spacious interiors, elegant finishes and convenient access to lifestyle destinations.">
+
+            <div class="property-image">
+              <img src="property-2.jpg" alt="Elegant premium apartment interior" loading="lazy">
+              <span class="property-badge">POPULAR</span>
+              <button class="wishlist-button" aria-label="Add The Ivory Residence to wishlist">
+                <i class="fa-regular fa-heart"></i>
+              </button>
+              <span class="property-purpose">FOR SALE</span>
+            </div>
+
+            <div class="property-info">
+              <div class="property-price">₹1.85 Cr</div>
+              <h3>The Ivory Residence</h3>
+              <p class="property-location"><i class="fa-solid fa-location-dot"></i> Indiranagar, Bengaluru</p>
+              <div class="property-specs">
+                <span><i class="fa-solid fa-bed"></i> 3 Beds</span>
+                <span><i class="fa-solid fa-bath"></i> 3 Baths</span>
+                <span><i class="fa-solid fa-maximize"></i> 1,850 sqft</span>
+              </div>
+              <button class="property-details-button" data-property="2">
+                View Details <i class="fa-solid fa-arrow-right"></i>
+              </button>
+            </div>
+          </article>
+
+          <!-- PROPERTY 3 -->
+          <article class="property-card"
+            data-id="3"
+            data-name="The Horizon Penthouse"
+            data-location="Koramangala, Bengaluru"
+            data-type="penthouse"
+            data-purpose="buy"
+            data-price="31500000"
+            data-price-label="₹3.15 Cr"
+            data-beds="4"
+            data-baths="4"
+            data-area="3100"
+            data-image="property-3.jpg"
+            data-description="A striking penthouse with panoramic city views, expansive windows, refined interiors and a private terrace.">
+
+            <div class="property-image">
+              <img src="property-3.jpg" alt="Luxury penthouse with panoramic city views" loading="lazy">
+              <span class="property-badge">EXCLUSIVE</span>
+              <button class="wishlist-button" aria-label="Add The Horizon Penthouse to wishlist">
+                <i class="fa-regular fa-heart"></i>
+              </button>
+              <span class="property-purpose">FOR SALE</span>
+            </div>
+
+            <div class="property-info">
+              <div class="property-price">₹3.15 Cr</div>
+              <h3>The Horizon Penthouse</h3>
+              <p class="property-location"><i class="fa-solid fa-location-dot"></i> Koramangala, Bengaluru</p>
+              <div class="property-specs">
+                <span><i class="fa-solid fa-bed"></i> 4 Beds</span>
+                <span><i class="fa-solid fa-bath"></i> 4 Baths</span>
+                <span><i class="fa-solid fa-maximize"></i> 3,100 sqft</span>
+              </div>
+              <button class="property-details-button" data-property="3">
+                View Details <i class="fa-solid fa-arrow-right"></i>
+              </button>
+            </div>
+          </article>
+
+          <!-- PROPERTY 4 -->
+          <article class="property-card"
+            data-id="4"
+            data-name="The Garden House"
+            data-location="Sarjapur Road, Bengaluru"
+            data-type="house"
+            data-purpose="rent"
+            data-price="85000"
+            data-price-label="₹85,000 / month"
+            data-beds="3"
+            data-baths="3"
+            data-area="2400"
+            data-image="property-4.jpg"
+            data-description="A welcoming family home surrounded by greenery, with comfortable bedrooms, spacious common areas and a peaceful garden.">
+
+            <div class="property-image">
+              <img src="property-4.jpg" alt="Contemporary family home with landscaped garden" loading="lazy">
+              <span class="property-badge">NEW LISTING</span>
+              <button class="wishlist-button" aria-label="Add The Garden House to wishlist">
+                <i class="fa-regular fa-heart"></i>
+              </button>
+              <span class="property-purpose">FOR RENT</span>
+            </div>
+
+            <div class="property-info">
+              <div class="property-price">₹85,000 <small>/ month</small></div>
+              <h3>The Garden House</h3>
+              <p class="property-location"><i class="fa-solid fa-location-dot"></i> Sarjapur Road, Bengaluru</p>
+              <div class="property-specs">
+                <span><i class="fa-solid fa-bed"></i> 3 Beds</span>
+                <span><i class="fa-solid fa-bath"></i> 3 Baths</span>
+                <span><i class="fa-solid fa-maximize"></i> 2,400 sqft</span>
+              </div>
+              <button class="property-details-button" data-property="4">
+                View Details <i class="fa-solid fa-arrow-right"></i>
+              </button>
+            </div>
+          </article>
+
+          <!-- PROPERTY 5 -->
+          <article class="property-card"
+            data-id="5"
+            data-name="The Modern Retreat"
+            data-location="Hebbal, Bengaluru"
+            data-type="villa"
+            data-purpose="buy"
+            data-price="55000000"
+            data-price-label="₹5.50 Cr"
+            data-beds="5"
+            data-baths="6"
+            data-area="4800"
+            data-image="property-5.jpg"
+            data-description="An architectural retreat featuring modern design, luxurious interiors, generous outdoor spaces and premium amenities.">
+
+            <div class="property-image">
+              <img src="property-5.jpg" alt="Modern luxury villa architecture" loading="lazy">
+              <span class="property-badge">PREMIUM</span>
+              <button class="wishlist-button" aria-label="Add The Modern Retreat to wishlist">
+                <i class="fa-regular fa-heart"></i>
+              </button>
+              <span class="property-purpose">FOR SALE</span>
+            </div>
+
+            <div class="property-info">
+              <div class="property-price">₹5.50 Cr</div>
+              <h3>The Modern Retreat</h3>
+              <p class="property-location"><i class="fa-solid fa-location-dot"></i> Hebbal, Bengaluru</p>
+              <div class="property-specs">
+                <span><i class="fa-solid fa-bed"></i> 5 Beds</span>
+                <span><i class="fa-solid fa-bath"></i> 6 Baths</span>
+                <span><i class="fa-solid fa-maximize"></i> 4,800 sqft</span>
+              </div>
+              <button class="property-details-button" data-property="5">
+                View Details <i class="fa-solid fa-arrow-right"></i>
+              </button>
+            </div>
+          </article>
+
+          <!-- PROPERTY 6 -->
+          <article class="property-card"
+            data-id="6"
+            data-name="The City Residence"
+            data-location="Jayanagar, Bengaluru"
+            data-type="apartment"
+            data-purpose="rent"
+            data-price="55000"
+            data-price-label="₹55,000 / month"
+            data-beds="2"
+            data-baths="2"
+            data-area="1450"
+            data-image="property-6.jpg"
+            data-description="A stylish city apartment with practical layouts, contemporary interiors and easy access to everyday conveniences.">
+
+            <div class="property-image">
+              <img src="property-6.jpg" alt="Modern city apartment living room" loading="lazy">
+              <span class="property-badge">GREAT VALUE</span>
+              <button class="wishlist-button" aria-label="Add The City Residence to wishlist">
+                <i class="fa-regular fa-heart"></i>
+              </button>
+              <span class="property-purpose">FOR RENT</span>
+            </div>
+
+            <div class="property-info">
+              <div class="property-price">₹55,000 <small>/ month</small></div>
+              <h3>The City Residence</h3>
+              <p class="property-location"><i class="fa-solid fa-location-dot"></i> Jayanagar, Bengaluru</p>
+              <div class="property-specs">
+                <span><i class="fa-solid fa-bed"></i> 2 Beds</span>
+                <span><i class="fa-solid fa-bath"></i> 2 Baths</span>
+                <span><i class="fa-solid fa-maximize"></i> 1,450 sqft</span>
+              </div>
+              <button class="property-details-button" data-property="6">
+                View Details <i class="fa-solid fa-arrow-right"></i>
+              </button>
+            </div>
+          </article>
+
+          <!-- PROPERTY 7 -->
+          <article class="property-card"
+            data-id="7"
+            data-name="The Lakeside Estate"
+            data-location="Yelahanka, Bengaluru"
+            data-type="villa"
+            data-purpose="buy"
+            data-price="68000000"
+            data-price-label="₹6.80 Cr"
+            data-beds="6"
+            data-baths="6"
+            data-area="5600"
+            data-image="property-7.jpg"
+            data-description="An impressive estate with elegant architecture, generous outdoor living areas and tranquil surroundings.">
+
+            <div class="property-image">
+              <img src="property-7.jpg" alt="Luxury estate with landscaped surroundings" loading="lazy">
+              <span class="property-badge">LUXURY</span>
+              <button class="wishlist-button" aria-label="Add The Lakeside Estate to wishlist">
+                <i class="fa-regular fa-heart"></i>
+              </button>
+              <span class="property-purpose">FOR SALE</span>
+            </div>
+
+            <div class="property-info">
+              <div class="property-price">₹6.80 Cr</div>
+              <h3>The Lakeside Estate</h3>
+              <p class="property-location"><i class="fa-solid fa-location-dot"></i> Yelahanka, Bengaluru</p>
+              <div class="property-specs">
+                <span><i class="fa-solid fa-bed"></i> 6 Beds</span>
+                <span><i class="fa-solid fa-bath"></i> 6 Baths</span>
+                <span><i class="fa-solid fa-maximize"></i> 5,600 sqft</span>
+              </div>
+              <button class="property-details-button" data-property="7">
+                View Details <i class="fa-solid fa-arrow-right"></i>
+              </button>
+            </div>
+          </article>
+
+          <!-- PROPERTY 8 -->
+          <article class="property-card"
+            data-id="8"
+            data-name="The Urban Loft"
+            data-location="HSR Layout, Bengaluru"
+            data-type="apartment"
+            data-purpose="rent"
+            data-price="42000"
+            data-price-label="₹42,000 / month"
+            data-beds="2"
+            data-baths="2"
+            data-area="1250"
+            data-image="property-8.jpg"
+            data-description="A contemporary urban apartment with a clean aesthetic, bright rooms and a practical open-plan layout.">
+
+            <div class="property-image">
+              <img src="property-8.jpg" alt="Contemporary urban loft apartment" loading="lazy">
+              <span class="property-badge">CITY LIVING</span>
+              <button class="wishlist-button" aria-label="Add The Urban Loft to wishlist">
+                <i class="fa-regular fa-heart"></i>
+              </button>
+              <span class="property-purpose">FOR RENT</span>
+            </div>
+
+            <div class="property-info">
+              <div class="property-price">₹42,000 <small>/ month</small></div>
+              <h3>The Urban Loft</h3>
+              <p class="property-location"><i class="fa-solid fa-location-dot"></i> HSR Layout, Bengaluru</p>
+              <div class="property-specs">
+                <span><i class="fa-solid fa-bed"></i> 2 Beds</span>
+                <span><i class="fa-solid fa-bath"></i> 2 Baths</span>
+                <span><i class="fa-solid fa-maximize"></i> 1,250 sqft</span>
+              </div>
+              <button class="property-details-button" data-property="8">
+                View Details <i class="fa-solid fa-arrow-right"></i>
+              </button>
+            </div>
+          </article>
+
+          <!-- PROPERTY 9 -->
+          <article class="property-card"
+            data-id="9"
+            data-name="The Signature Residence"
+            data-location="Sadashivanagar, Bengaluru"
+            data-type="penthouse"
+            data-purpose="buy"
+            data-price="89000000"
+            data-price-label="₹8.90 Cr"
+            data-beds="5"
+            data-baths="6"
+            data-area="6200"
+            data-image="property-9.jpg"
+            data-description="A signature luxury residence with exceptional proportions, elegant finishes and carefully considered architectural details.">
+
+            <div class="property-image">
+              <img src="property-9.jpg" alt="Signature luxury residence" loading="lazy">
+              <span class="property-badge">SIGNATURE</span>
+              <button class="wishlist-button" aria-label="Add The Signature Residence to wishlist">
+                <i class="fa-regular fa-heart"></i>
+              </button>
+              <span class="property-purpose">FOR SALE</span>
+            </div>
+
+            <div class="property-info">
+              <div class="property-price">₹8.90 Cr</div>
+              <h3>The Signature Residence</h3>
+              <p class="property-location"><i class="fa-solid fa-location-dot"></i> Sadashivanagar, Bengaluru</p>
+              <div class="property-specs">
+                <span><i class="fa-solid fa-bed"></i> 5 Beds</span>
+                <span><i class="fa-solid fa-bath"></i> 6 Baths</span>
+                <span><i class="fa-solid fa-maximize"></i> 6,200 sqft</span>
+              </div>
+              <button class="property-details-button" data-property="9">
+                View Details <i class="fa-solid fa-arrow-right"></i>
+              </button>
+            </div>
+          </article>
+
+        </div>
+
+        <div class="no-results" id="noResults">
+          <i class="fa-solid fa-house-circle-exclamation"></i>
+          <h3>No properties found</h3>
+          <p>Try changing your search or filters.</p>
+          <button class="btn btn-dark" id="resetFilters">Reset Filters</button>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section about-section" id="about">
+      <div class="container about-grid">
+
+        <div class="about-images">
+          <div class="about-main-image">
+            <img src="property-5.jpg" alt="Architectural luxury home" loading="lazy">
+          </div>
+          <div class="about-small-image">
+            <img src="property-2.jpg" alt="Elegant residential interiors" loading="lazy">
+          </div>
+          <div class="about-experience">
+            <span class="experience-number">EST.</span>
+            <strong>ESTATELY</strong>
+            <small>Curated Living</small>
+          </div>
+        </div>
+
+        <div class="about-content">
+          <span class="eyebrow">A DIFFERENT WAY TO FIND HOME</span>
+          <h2>More than a property.<br><em>A place to belong.</em></h2>
+
+          <p>
+            Finding the right home is about more than location and square
+            footage. It is about the feeling of arriving somewhere that
+            fits your life, your ambitions and your dreams.
+          </p>
+
+          <p>
+            ESTATELY brings thoughtfully presented properties and
+            personal guidance together to make discovering your next
+            space a more meaningful experience.
+          </p>
+
+          <div class="about-points">
+            <div><i class="fa-solid fa-check"></i> Carefully presented properties</div>
+            <div><i class="fa-solid fa-check"></i> Clear and helpful information</div>
+            <div><i class="fa-solid fa-check"></i> A people-first experience</div>
+          </div>
+
+          <a href="#contact" class="btn btn-dark">
+            Get in Touch <i class="fa-solid fa-arrow-right"></i>
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="section services-section" id="services">
+      <div class="container">
+
+        <div class="section-heading centered-heading">
+          <div>
+            <span class="eyebrow">WHAT WE DO</span>
+            <h2>Property journeys, <em>made simpler.</em></h2>
+            <p>Explore the services that help you move confidently towards your next space.</p>
+          </div>
+        </div>
+
+        <div class="services-grid">
+
+          <article class="service-card">
+            <div class="service-icon"><i class="fa-solid fa-house"></i></div>
+            <span class="service-number">01</span>
+            <h3>Buy a Property</h3>
+            <p>Discover homes and investment opportunities that match your goals and lifestyle.</p>
+            <a href="#properties">Explore homes <i class="fa-solid fa-arrow-right"></i></a>
+          </article>
+
+          <article class="service-card service-featured">
+            <div class="service-icon"><i class="fa-solid fa-key"></i></div>
+            <span class="service-number">02</span>
+            <h3>Rent a Property</h3>
+            <p>Find comfortable, thoughtfully selected spaces for your next chapter.</p>
+            <a href="#properties">Explore rentals <i class="fa-solid fa-arrow-right"></i></a>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon"><i class="fa-solid fa-building"></i></div>
+            <span class="service-number">03</span>
+            <h3>Sell a Property</h3>
+            <p>Present your property with clarity and connect with interested buyers.</p>
+            <a href="#contact">Contact our team <i class="fa-solid fa-arrow-right"></i></a>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- EDITORIAL BANNER -->
+    <section class="editorial-banner">
+      <div class="editorial-image">
+        <img src="property-7.jpg" alt="Luxury property surrounded by greenery" loading="lazy">
+      </div>
+      <div class="editorial-overlay"></div>
+
+      <div class="container editorial-content">
+        <span class="eyebrow">THE ART OF LIVING WELL</span>
+        <h2>Spaces that inspire.<br><em>Stories that last.</em></h2>
+        <p>Because the best address is the one that feels like yours.</p>
+        <a href="#properties" class="btn btn-gold">
+          Discover the Collection <i class="fa-solid fa-arrow-right"></i>
+        </a>
+      </div>
+    </section>
+
+    <!-- AGENTS -->
+    <section class="section agents-section" id="agents">
+      <div class="container">
+
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">HERE TO GUIDE YOU</span>
+            <h2>People behind <em>the properties.</em></h2>
+            <p>Our sample agent profiles represent the personal guidance at the heart of ESTATELY.</p>
+          </div>
+        </div>
+
+        <div class="agents-grid">
+
+          <article class="agent-card">
+            <div class="agent-avatar agent-avatar-one">
+              <span>AR</span>
+            </div>
+            <div class="agent-info">
+              <span class="agent-role">PROPERTY CONSULTANT</span>
+              <h3>Arjun Rao</h3>
+              <p>Residential properties and family homes</p>
+              <a href="#contact" class="agent-link">Contact agent <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+          </article>
+
+          <article class="agent-card">
+            <div class="agent-avatar agent-avatar-two">
+              <span>SM</span>
+            </div>
+            <div class="agent-info">
+              <span class="agent-role">SENIOR ADVISOR</span>
+              <h3>Sarah Mathew</h3>
+              <p>Luxury homes and premium residences</p>
+              <a href="#contact" class="agent-link">Contact agent <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+          </article>
+
+          <article class="agent-card">
+            <div class="agent-avatar agent-avatar-three">
+              <span>VK</span>
+            </div>
+            <div class="agent-info">
+              <span class="agent-role">PROPERTY SPECIALIST</span>
+              <h3>Vikram Kumar</h3>
+              <p>Property investments and urban living</p>
+              <a href="#contact" class="agent-link">Contact agent <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="section testimonials-section" id="testimonials">
+      <div class="container testimonial-layout">
+
+        <div class="testimonial-heading">
+          <span class="eyebrow">THE EXPERIENCE</span>
+          <h2>A home is where <em>life happens.</em></h2>
+          <p>Thoughtful service makes every property journey feel more personal.</p>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+          <p class="testimonial-text">
+            “The right space changes how you experience every day.
+            We believe discovering that space should feel just as special.”
+          </p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">E</div>
+            <div>
+              <strong>The ESTATELY Philosophy</strong>
+              <small>Find your place. Live your story.</small>
+            </div>
+          </div>
+          <span class="testimonial-disclaimer">BRAND STATEMENT — NOT A CUSTOMER REVIEW</span>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact-section" id="contact">
+      <div class="container contact-grid">
+
+        <div class="contact-content">
+          <span class="eyebrow">LET'S FIND YOUR PLACE</span>
+          <h2>Your next chapter<br>starts <em>with a conversation.</em></h2>
+          <p>
+            Tell us what you are looking for. Share your preferences
+            and our sample enquiry experience will help you take the
+            next step.
+          </p>
+
+          <div class="contact-details">
+            <div class="contact-detail">
+              <span class="contact-icon"><i class="fa-solid fa-location-dot"></i></span>
+              <div>
+                <strong>Our Location</strong>
+                <p>Bengaluru, Karnataka, India</p>
+              </div>
+            </div>
+
+            <div class="contact-detail">
+              <span class="contact-icon"><i class="fa-solid fa-envelope"></i></span>
+              <div>
+                <strong>Email</strong>
+                <p>hello@estately.example</p>
+              </div>
+            </div>
+
+            <div class="contact-detail">
+              <span class="contact-icon"><i class="fa-solid fa-phone"></i></span>
+              <div>
+                <strong>Phone</strong>
+                <p>+91 00000 00000</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-form-container">
+          <div class="form-heading">
+            <span class="eyebrow">PROPERTY ENQUIRY</span>
+            <h3>Tell us what you need.</h3>
+            <p>Fill in your details to create a demo enquiry.</p>
+          </div>
+
+          <form id="contactForm" class="contact-form">
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="contactName">Your Name *</label>
+                <input type="text" id="contactName" placeholder="Enter your name" required maxlength="70">
+              </div>
+
+              <div class="form-group">
+                <label for="contactPhone">Phone Number *</label>
+                <input type="tel" id="contactPhone" placeholder="+91 98765 43210" required maxlength="18">
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="contactEmail">Email Address *</label>
+              <input type="email" id="contactEmail" placeholder="you@example.com" required maxlength="100">
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="contactInterest">I'm interested in *</label>
+                <select id="contactInterest" required>
+                  <option value="">Select an option</option>
+                  <option value="Buying">Buying a property</option>
+                  <option value="Renting">Renting a property</option>
+                  <option value="Selling">Selling a property</option>
+                  <option value="Other">Other enquiry</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="contactProperty">Property Type</label>
+                <select id="contactProperty">
+                  <option value="Any">Any type</option>
+                  <option value="Villa">Villa</option>
+                  <option value="Apartment">Apartment</option>
+                  <option value="House">House</option>
+                  <option value="Penthouse">Penthouse</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="contactMessage">Your Message</label>
+              <textarea id="contactMessage" rows="4" placeholder="Tell us about your ideal property..." maxlength="1000"></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-dark form-submit">
+              Submit Enquiry <i class="fa-solid fa-arrow-right"></i>
+            </button>
+
+            <small class="form-note">
+              Demo form only. Your enquiry is stored locally in this browser and is not sent to an agent.
+            </small>
+
+          </form>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- FINAL CTA -->
+    <section class="final-cta">
+      <div class="container final-cta-content">
+        <div>
+          <span class="eyebrow">YOUR STORY. YOUR SPACE.</span>
+          <h2>Ready to find <em>your place?</em></h2>
+          <p>Let your next chapter begin with ESTATELY.</p>
+        </div>
+        <a href="#contact" class="btn btn-light">
+          Start Your Journey <i class="fa-solid fa-arrow-right"></i>
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-main">
+
+      <div class="footer-brand-column">
+        <a href="#home" class="brand footer-brand">
+          <span class="brand-icon"><i class="fa-solid fa-house-chimney"></i></span>
+          <span class="brand-name">ESTATELY<span class="brand-dot">.</span></span>
+        </a>
+
+        <p>
+          Thoughtfully selected properties for the way you want to live.
+          Find your place. Live your story.
+        </p>
+
+        <div class="social-links">
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="#" aria-label="Pinterest"><i class="fa-brands fa-pinterest-p"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-column">
+        <h4>Explore</h4>
+        <a href="#home">Home</a>
+        <a href="#properties">Properties</a>
+        <a href="#about">About Us</a>
+        <a href="#services">Our Services</a>
+        <a href="#agents">Our Agents</a>
+      </div>
+
+      <div class="footer-column">
+        <h4>Property Types</h4>
+        <a href="#properties">Luxury Villas</a>
+        <a href="#properties">Apartments</a>
+        <a href="#properties">Family Homes</a>
+        <a href="#properties">Penthouses</a>
+        <a href="#properties">Rental Properties</a>
+      </div>
+
+      <div class="footer-column">
+        <h4>Get in Touch</h4>
+        <p><i class="fa-solid fa-location-dot"></i> Bengaluru, India</p>
+        <p><i class="fa-solid fa-envelope"></i> hello@estately.example</p>
+        <p><i class="fa-solid fa-phone"></i> +91 00000 00000</p>
+        <a href="#contact" class="footer-contact-link">Send an Enquiry <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-content">
+        <p>© <span id="currentYear"></span> ESTATELY. All rights reserved.</p>
+        <p class="footer-demo-note">Concept website · Demonstration properties</p>
+        <p>Designed by <a href="https://echox.co.in">ECHOX</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- PROPERTY DETAILS MODAL -->
+  <div class="modal" id="propertyModal" aria-hidden="true">
+    <div class="modal-backdrop" data-close-modal></div>
+
+    <div class="modal-content" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="modalClose" aria-label="Close property details">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+
+      <div class="modal-image">
+        <img src="" alt="Selected property" id="modalImage">
+        <span class="property-purpose" id="modalPurpose"></span>
+      </div>
+
+      <div class="modal-details">
+        <span class="eyebrow">ESTATELY PROPERTY COLLECTION</span>
+        <h2 id="modalTitle">Property Name</h2>
+        <p class="modal-location" id="modalLocation"></p>
+        <div class="modal-price" id="modalPrice"></div>
+        <p class="modal-description" id="modalDescription"></p>
+
+        <div class="modal-specs">
+          <span><i class="fa-solid fa-bed"></i> <strong id="modalBeds"></strong> Beds</span>
+          <span><i class="fa-solid fa-bath"></i> <strong id="modalBaths"></strong> Baths</span>
+          <span><i class="fa-solid fa-maximize"></i> <strong id="modalArea"></strong> sqft</span>
+        </div>
+
+        <button class="btn btn-dark modal-enquire" id="modalEnquire">
+          Enquire About This Property <i class="fa-solid fa-arrow-right"></i>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST NOTIFICATION -->
+  <div class="toast" id="toast" role="status" aria-live="polite">
+    <i class="fa-solid fa-circle-check" id="toastIcon"></i>
+    <span id="toastMessage">Message</span>
+    <button id="toastClose" aria-label="Close notification">
+      <i class="fa-solid fa-xmark"></i>
+    </button>
+  </div>
+
+  <!-- BACK TO TOP -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
